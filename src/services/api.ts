@@ -3,7 +3,7 @@
  * Terhubung langsung ke Backend Express & PostgreSQL
  */
 
-const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://api-pos.vimtk.cloud/api";
+const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || "https://api-pos.vaxel.my.id/api";
 
 class ApiService {
   private token: string | null = null;

@@ -131,7 +131,7 @@ describe('Black Box Testing: Manual Transfer Withdrawal & Policy Enforcement', (
       api.setToken('admin-valid-jwt');
 
       const withdrawalId = 'wd-nov-001';
-      const proofUrl = 'https://storage.vimtk.cloud/proofs/mbca-ref-8829104.jpg';
+      const proofUrl = 'https://storage.vaxel.my.id/proofs/mbca-ref-8829104.jpg';
       const adminNotes = 'Transfer manual m-BCA Ref: 8829104 a/n PT Pro Teknologi ke rekening Budi Santoso';
 
       const mockProcessResponse = {
@@ -177,7 +177,7 @@ describe('Black Box Testing: Manual Transfer Withdrawal & Policy Enforcement', (
             amount: 500000,
             netAmount: 487500,
             status: 'COMPLETED',
-            proofUrl: 'https://storage.vimtk.cloud/proofs/mbca-ref-8829104.jpg',
+            proofUrl: 'https://storage.vaxel.my.id/proofs/mbca-ref-8829104.jpg',
             adminNotes: 'Transfer manual m-BCA Ref: 8829104',
             createdAt: '2026-11-03T02:00:00Z',
           },
@@ -193,7 +193,7 @@ describe('Black Box Testing: Manual Transfer Withdrawal & Policy Enforcement', (
       const history = await api.getWithdrawalHistory();
       expect(history.length).toBe(1);
       expect(history[0].status).toBe('COMPLETED');
-      expect(history[0].proofUrl).toBe('https://storage.vimtk.cloud/proofs/mbca-ref-8829104.jpg');
+      expect(history[0].proofUrl).toBe('https://storage.vaxel.my.id/proofs/mbca-ref-8829104.jpg');
     });
   });
 });

@@ -54,12 +54,12 @@ describe('Black Box Testing: Superadmin Business Command Center Multi-Tenant Wor
       id: 'tnt-dimsum-intan',
       name: 'Dimsum Intan Resto & Food Truck',
       slug: 'dimsumintan',
-      customDomain: 'dimsumintan.vimtk.cloud',
-      posUrl: 'https://dimsumintan.vimtk.cloud',
+      customDomain: 'dimsumintan.vaxel.my.id',
+      posUrl: 'https://dimsumintan.vaxel.my.id',
       plan: 'GROWTH',
       status: 'ACTIVE',
       ownerName: 'Ibu Intan Permata',
-      ownerEmail: 'owner@dimsumintan.vimtk.cloud',
+      ownerEmail: 'owner@dimsumintan.vaxel.my.id',
       ownerPhone: '081284525304',
       maxOutlets: 5,
       usedOutlets: 4,
@@ -74,8 +74,8 @@ describe('Black Box Testing: Superadmin Business Command Center Multi-Tenant Wor
       id: 'tnt-barakah-food',
       name: 'Barakah Food Industry',
       slug: 'barakahfood',
-      customDomain: 'barakahfood.vimtk.cloud',
-      posUrl: 'https://barakahfood.vimtk.cloud',
+      customDomain: 'barakahfood.vaxel.my.id',
+      posUrl: 'https://barakahfood.vaxel.my.id',
       plan: 'ENTERPRISE',
       status: 'ACTIVE',
       ownerName: 'Haji Ahmad Barakah',
@@ -94,8 +94,8 @@ describe('Black Box Testing: Superadmin Business Command Center Multi-Tenant Wor
       id: 'tnt-otgbracket',
       name: 'OtgBracket Hardware Store',
       slug: 'otgbracket',
-      customDomain: 'otgbracket.vimtk.cloud',
-      posUrl: 'https://otgbracket.vimtk.cloud',
+      customDomain: 'otgbracket.vaxel.my.id',
+      posUrl: 'https://otgbracket.vaxel.my.id',
       plan: 'STARTER',
       status: 'REVIEW',
       ownerName: 'Bambang Otg',
@@ -114,7 +114,7 @@ describe('Black Box Testing: Superadmin Business Command Center Multi-Tenant Wor
       id: 'tnt-suspended-store',
       name: 'Warung Beku Nonaktif',
       slug: 'warungbeku',
-      posUrl: 'https://warungbeku.vimtk.cloud',
+      posUrl: 'https://warungbeku.vaxel.my.id',
       plan: 'STARTER',
       status: 'SUSPENDED',
       ownerName: 'Slamet',
@@ -186,8 +186,8 @@ describe('Black Box Testing: Superadmin Business Command Center Multi-Tenant Wor
       id: `tnt-${cleanSlug}`,
       name: input.name.trim(),
       slug: cleanSlug,
-      customDomain: input.customDomain?.trim() || `${cleanSlug}.vimtk.cloud`,
-      posUrl: `https://${cleanSlug}.vimtk.cloud`,
+      customDomain: input.customDomain?.trim() || `${cleanSlug}.vaxel.my.id`,
+      posUrl: `https://${cleanSlug}.vaxel.my.id`,
       plan: input.plan,
       status: 'ACTIVE',
       ownerName: input.ownerName.trim(),
@@ -273,7 +273,7 @@ describe('Black Box Testing: Superadmin Business Command Center Multi-Tenant Wor
       expect(searchResult).toHaveLength(1);
       expect(searchResult[0].slug).toBe('dimsumintan');
 
-      const domainSearch = filterTenants(sampleTenants, 'barakahfood.vimtk.cloud', 'ALL', 'ALL');
+      const domainSearch = filterTenants(sampleTenants, 'barakahfood.vaxel.my.id', 'ALL', 'ALL');
       expect(domainSearch).toHaveLength(1);
       expect(domainSearch[0].slug).toBe('barakahfood');
     });

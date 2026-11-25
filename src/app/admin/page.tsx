@@ -1186,7 +1186,7 @@ export default function AdminDashboardPage() {
                       </button>
                     ) : (
                       <a
-                        href={`https://pos-${req.deployedTenantSlug || req.storeName.toLowerCase().replace(/[^a-z0-9]/g, "")}.vimtk.cloud`}
+                        href={`https://pos-${req.deployedTenantSlug || req.storeName.toLowerCase().replace(/[^a-z0-9]/g, "")}.vaxel.my.id`}
                         target="_blank"
                         rel="noreferrer"
                         className="flex-1 py-2 rounded-xl bg-[#102A43] hover:bg-[#0B1D3A] text-white font-bold text-xs flex items-center justify-center gap-1 transition-colors"
@@ -1532,7 +1532,7 @@ export default function AdminDashboardPage() {
                               type="button"
                               onClick={() => {
                                 setApprovalModalWithdrawal(w);
-                                setProofUrlInput(`https://storage.vimtk.cloud/proofs/mbca-${w.id.slice(0, 8)}.jpg`);
+                                setProofUrlInput(`https://storage.vaxel.my.id/proofs/mbca-${w.id.slice(0, 8)}.jpg`);
                                 setAdminNotesInput(`Transfer manual m-BCA Ref: ${Math.floor(10000000 + Math.random() * 90000000)} a/n PT Pro Teknologi`);
                               }}
                               className="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs inline-flex items-center gap-1 shadow-sm transition-all"
@@ -2126,7 +2126,7 @@ export default function AdminDashboardPage() {
                   type="text"
                   value={proofUrlInput}
                   onChange={(e) => setProofUrlInput(e.target.value)}
-                  placeholder="https://storage.vimtk.cloud/proofs/..."
+                  placeholder="https://storage.vaxel.my.id/proofs/..."
                   className="w-full h-10 px-3 rounded-xl bg-slate-50 border border-slate-300 font-mono text-xs text-slate-800 outline-none focus:bg-white focus:border-[#F97316]"
                 />
               </div>
@@ -2319,7 +2319,7 @@ export default function AdminDashboardPage() {
                     <input
                       type="email"
                       required
-                      placeholder="budi@vimtk.cloud"
+                      placeholder="budi@vaxel.my.id"
                       value={newSalesForm.email}
                       onChange={(e) => setNewSalesForm({ ...newSalesForm, email: e.target.value })}
                       className="w-full h-11 px-3.5 text-xs rounded-xl border border-slate-300 focus:outline-none focus:border-blue-500 focus:ring-2 focus:ring-blue-100 bg-white"

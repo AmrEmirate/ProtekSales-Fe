@@ -196,7 +196,7 @@ describe('White Box Testing: api.ts (REST API Client)', () => {
             uiRequest: { id: 'req-1', status: 'APPROVED' },
             outlet: { id: 'outlet-1' },
             tenantSlug: 'boba-tea',
-            posUrl: 'https://pos-boba-tea.vimtk.cloud',
+            posUrl: 'https://pos-boba-tea.vaxel.my.id',
             licenseKey: 'LIC-1',
           },
         }),
@@ -228,7 +228,7 @@ describe('White Box Testing: api.ts (REST API Client)', () => {
 
       const payload = {
         name: 'Budi Sales',
-        email: 'budi@vimtk.cloud',
+        email: 'budi@vaxel.my.id',
         password: 'securePassword123!',
         phone: '628123456789',
         tier: 'GOLD',

@@ -136,7 +136,7 @@ describe('Black Box Testing: Sales UI Approval Workflow & Hak Otorisasi Sales', 
             name: 'Kopi Kenangan Senja',
           },
           tenantSlug: 'kopi-senja',
-          posUrl: 'https://pos-kopi-senja.vimtk.cloud',
+          posUrl: 'https://pos-kopi-senja.vaxel.my.id',
           licenseKey: 'LIC-KOPI-SENJA-2026',
         },
       };
@@ -151,7 +151,7 @@ describe('Black Box Testing: Sales UI Approval Workflow & Hak Otorisasi Sales', 
 
       expect(approvalResult.success).toBe(true);
       expect(approvalResult.data.uiRequest.status).toBe('APPROVED');
-      expect(approvalResult.data.posUrl).toBe('https://pos-kopi-senja.vimtk.cloud');
+      expect(approvalResult.data.posUrl).toBe('https://pos-kopi-senja.vaxel.my.id');
       expect(approvalResult.data.tenantSlug).toBe('kopi-senja');
       expect(approvalResult.data.licenseKey).toBe('LIC-KOPI-SENJA-2026');
     });

@@ -182,7 +182,7 @@ export default function BusinessCommandCenterPage() {
             const mainOutlet = ct.mainOutlet || (Array.isArray(ct.outlets) ? ct.outlets[0] : null);
             const domainUrl = ct.customDomain
               ? `https://${ct.customDomain}`
-              : `https://${ct.slug}.vimtk.cloud`;
+              : `https://${ct.slug}.vaxel.my.id`;
 
             const locCluster = ct.cluster || (mainOutlet ? `${mainOutlet.city || ''} (${mainOutlet.address || ''})` : 'Pusat');
 
@@ -204,7 +204,7 @@ export default function BusinessCommandCenterPage() {
               planDescription: ct.planDescription,
               status: ct.status === "ACTIVE" ? "ACTIVE" : "SUSPENDED",
               ownerName: ct.ownerName || "Owner Toko",
-              ownerEmail: ct.ownerEmail || `${ct.slug}@vimtk.cloud`,
+              ownerEmail: ct.ownerEmail || `${ct.slug}@vaxel.my.id`,
               ownerPhone: ct.ownerPhone || mainOutlet?.phone || "-",
               maxOutlets: maxCount,
               usedOutlets: usedCount,
@@ -697,7 +697,7 @@ export default function BusinessCommandCenterPage() {
                               {tenant.name}
                             </div>
                             <div className="text-[11px] text-slate-400 flex items-center gap-1 truncate">
-                              <span className="text-[#38BDF8]">{tenant.customDomain || `${tenant.slug}.vimtk.cloud`}</span>
+                              <span className="text-[#38BDF8]">{tenant.customDomain || `${tenant.slug}.vaxel.my.id`}</span>
                             </div>
                           </div>
                         </div>
@@ -906,7 +906,7 @@ export default function BusinessCommandCenterPage() {
                       placeholder="kopikenangan"
                       className="w-full py-2 bg-transparent text-white focus:outline-none"
                     />
-                    <span className="text-[10px] text-slate-500 font-mono">.vimtk.cloud</span>
+                    <span className="text-[10px] text-slate-500 font-mono">.vaxel.my.id</span>
                   </div>
                 </div>
 
@@ -1246,7 +1246,7 @@ export default function BusinessCommandCenterPage() {
                   rel="noreferrer"
                   className="font-mono text-[#38BDF8] hover:underline flex items-center gap-1"
                 >
-                  <span>{selectedTenant.slug}.vimtk.cloud</span>
+                  <span>{selectedTenant.slug}.vaxel.my.id</span>
                   <span className="material-symbols-outlined text-[12px]">open_in_new</span>
                 </a>
               </div>

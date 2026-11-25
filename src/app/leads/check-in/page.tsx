@@ -376,7 +376,7 @@ export default function CheckInPage() {
         address: address ? address.trim() : "Alamat Operasional",
         category,
         subdomain: cleanSubdomain,
-        customDomain: `${cleanSubdomain}.vimtk.cloud`,
+        customDomain: `${cleanSubdomain}.vaxel.my.id`,
         planCode: selectedPlanCode,
         username: ownerUsername.trim(),
         password: ownerPassword,
@@ -403,7 +403,7 @@ export default function CheckInPage() {
         date: "Hari ini",
         distance: salesChannel === "OFFLINE" ? "12 m (Closing Deal)" : "Online Outreach WA (Closing)",
         status: "DEAL",
-        notes: `Cloud POS Berhasil Dibuat: https://${cleanSubdomain}.vimtk.cloud - Username: ${ownerUsername}`,
+        notes: `Cloud POS Berhasil Dibuat: https://${cleanSubdomain}.vaxel.my.id - Username: ${ownerUsername}`,
         coordinates: { lat: -6.2918, lng: 106.7972 },
       });
     } catch (err: any) {
@@ -1449,7 +1449,7 @@ export default function CheckInPage() {
                   />
                 </div>
                 <div className="h-11 px-3 sm:px-4 rounded-r-xl bg-slate-200 border-y border-r border-[#CBD5E1] flex items-center text-xs font-bold text-slate-700 shrink-0 select-none">
-                  .vimtk.cloud
+                  .vaxel.my.id
                 </div>
               </div>
               <span className="text-[10px] text-slate-400 block">Domain aktif instan yang otomatis di-deploy server.</span>

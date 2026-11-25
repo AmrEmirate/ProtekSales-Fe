@@ -82,8 +82,8 @@ describe('Black Box Testing: Sales Channel Workflow (Offline & Online Multi-Outl
           uiRequest: { id: 'req-001', status: 'DEPLOYED' },
           outlet: { id: 'outlet-001', name: 'Bakso Mas Kumis' },
           tenantSlug: 'bakso-kumis',
-          subdomain: 'pos-bakso-kumis.vimtk.cloud',
-          posUrl: 'https://pos-bakso-kumis.vimtk.cloud',
+          subdomain: 'pos-bakso-kumis.vaxel.my.id',
+          posUrl: 'https://pos-bakso-kumis.vaxel.my.id',
           licenseKey: 'PROPOS-BKSO-9921',
           credentials: {
             username: 'owner_bakso_kumis',
